@@ -1,0 +1,2 @@
+print("Attendance Dashboard")
+print("Dashboard loaded successfully.")
